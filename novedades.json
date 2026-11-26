@@ -202,15 +202,6 @@
   ],
   "sales": [
     {
-      "version": 75,
-      "nombre": "4.1",
-      "fecha": "2026-09-26",
-      "novedades": [
-        "Las existencias del mostrador bajan bien al vender cuando el negocio también tiene almacén.",
-        "Buscar actualizaciones en Ajustes: el aviso de versión nueva sale una sola vez y actualizas cuando quieras."
-      ]
-    },
-    {
       "version": 76,
       "nombre": "4.1",
       "fecha": "2026-09-27",
@@ -403,6 +394,12 @@
         "Lo que entra a media jornada se suma una sola vez",
         "Al cerrar el turno vuelve todo lo vendido, también lo que llegó a media jornada"
       ]
+    },
+    {
+      "version": 95,
+      "nombre": "4.4.0",
+      "fecha": "2026-11-26",
+      "novedades": []
     }
   ]
 }
