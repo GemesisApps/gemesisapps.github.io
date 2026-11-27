@@ -202,17 +202,6 @@
   ],
   "sales": [
     {
-      "version": 76,
-      "nombre": "4.1",
-      "fecha": "2026-09-27",
-      "novedades": [
-        "Al pasar el turno, la caja pasa con él: el siguiente abre con lo que quedó en la gaveta.",
-        "Eliges a quién pasarle el turno, también al dueño si vende.",
-        "En el teléfono del dueño, KuboSales abre y cierra el turno con KuboGo sin registrarse ni pasar archivos.",
-        "Ya no aparece el recorrido guiado."
-      ]
-    },
-    {
       "version": 77,
       "nombre": "4.1",
       "fecha": "2026-09-27",
@@ -400,6 +389,14 @@
       "nombre": "4.4.0",
       "fecha": "2026-11-26",
       "novedades": []
+    },
+    {
+      "version": 96,
+      "nombre": "4.4.1",
+      "fecha": "2026-11-26",
+      "novedades": [
+        "Al cobrar se puede aplicar el recargo o impuesto que pone el dueño en Comisiones"
+      ]
     }
   ]
 }
